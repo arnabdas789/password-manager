@@ -1,11 +1,7 @@
-# Password Manager
+# password-manager
 
-A local password generator and password-strength checker.
+🚀 **Live Demo:** https://arnabdas789.github.io/password-manager/
 
-**Developer:** Arnab Das
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/password-manager/)
 
-## Run locally
-Open `index.html` in your browser.
-
-## Live Demo
-https://arnabdas789.github.io/password-manager/
+password-manager built with HTML, CSS and JavaScript by Arnab Das.
