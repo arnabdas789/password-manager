@@ -1,7 +1,25 @@
-# password-manager
+<div align="center">
 
-🚀 **Live Demo:** https://arnabdas789.github.io/password-manager/
+# ⚡ Password Manager
+### password-manager built with HTML, CSS and JavaScript
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/password-manager/)
+<p>
+  <a href="https://arnabdas789.github.io/password-manager/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-password-manager built with HTML, CSS and JavaScript by Arnab Das.
+</div>
+
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/password-manager/](https://arnabdas789.github.io/password-manager/)
+- **Source Code:** [https://github.com/arnabdas789/password-manager](https://github.com/arnabdas789/password-manager)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
